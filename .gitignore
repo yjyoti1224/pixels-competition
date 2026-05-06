@@ -1,0 +1,33 @@
+# Data (too large for git)
+data/train.csv
+data/val.csv
+data/images/
+
+# Model checkpoints
+checkpoints/
+checkpoints_r8a/
+checkpoints_r8b/
+
+# Outputs
+output/
+output_r8a/
+output_r8b/
+output_r9/
+output_tta/
+output_ensemble_logit/
+output_3way/
+logs/
+
+# Reports (binary files)
+*.docx
+
+# Submissions
+submission_*.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
